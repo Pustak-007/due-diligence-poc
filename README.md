@@ -21,7 +21,7 @@ Held-out test: 5 packs, 100 checks, 12 seeded defects.
 | Model decides every check itself | 10 of 12 | 4 | 0 | 1 of 5 |
 | **Model extracts, Python checks** | **12 of 12** | **0** | **0** | **5 of 5** |
 
-Extraction got 195 of 195 fields right on the held-out packs. The fixed-label parser got 129, because two packs use other words, such as "Turnover" for "Revenue". The model on its own made mistakes on retained earnings, a 25% ownership limit, the age of the accounts and a current ratio.
+Extraction got 195 of 195 fields right on the held-out packs. The fixed-label parser got 129, because three packs use other words, such as "Turnover" for "Revenue". The model on its own made mistakes on retained earnings, a 25% ownership limit, the age of the accounts and a current ratio.
 
 **Read these numbers with care.** The packs are short, clean and made by the same author as the code. A perfect score here shows that the design works, not that it would be perfect on real files.
 
