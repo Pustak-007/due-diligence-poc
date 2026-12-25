@@ -1,0 +1,7 @@
+Extract facts from this application form. Copy values exactly as printed. Use null when a value is blank or absent. Do not correct, calculate or guess.
+
+Reply with JSON only:
+{{"company_name": str, "registration_number": str|null, "incorporation_date": str|null, "application_date": str|null, "br_valid_until": str|null, "declared_revenue": str|null (include currency and words such as "million"), "owners": [{{"name": str, "percent": str}}], "beneficial_owners": [str], "directors_form": [str], "related_party_declared": "Yes"|"No"|null}}
+
+FORM TEXT:
+{text}

@@ -1,0 +1,7 @@
+Extract facts from these notes and the auditor's report. Use null when a fact is absent. Do not guess.
+
+Reply with JSON only:
+{{"directors_accounts": [str], "related_party_in_notes": "Yes" if the notes describe any related-party transaction or balance, otherwise "No", "going_concern_doubt": "Yes" if a material uncertainty or significant doubt about going concern is stated, otherwise "No", "audit_opinion": "unmodified"|"qualified"|"adverse"|"disclaimer", "audit_date": str|null, "basis": {{"related_party_in_notes": "<short exact quote>", "going_concern_doubt": "<short exact quote>", "audit_opinion": "<short exact quote>"}}}}
+
+NOTES TEXT:
+{text}

@@ -1,0 +1,9 @@
+You review a business account application. Decide whether each check passes or fails, using only the text below.
+
+Checks:
+{checks}
+
+Reply with JSON only: {{"results": {{"F1": "pass" or "fail", ...}}}} with one entry per check id.
+
+APPLICATION PACK:
+{text}

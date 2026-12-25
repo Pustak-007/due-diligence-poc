@@ -1,0 +1,7 @@
+Extract figures from these financial statements. Copy each figure exactly as printed, with commas and brackets. Labels differ between companies, so match by meaning. Use null when a figure is absent. Do not correct, calculate or guess, even if the figures look inconsistent.
+
+Reply with JSON only, with these keys:
+currency_unit (as printed, for example "HK$'000"), year_end, revenue, cost_of_sales, gross_profit, operating_expenses, finance_costs, profit_before_tax, tax, net_profit, non_current_assets, cash (cash line in the statement of financial position), current_assets, total_assets, current_liabilities, non_current_liabilities, total_liabilities, equity, opening_cash, net_cash_change, closing_cash (closing figure in the cash flow summary), opening_retained, dividends, closing_retained
+
+STATEMENTS TEXT:
+{text}
