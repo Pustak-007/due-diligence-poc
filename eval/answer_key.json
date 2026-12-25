@@ -1,0 +1,529 @@
+{
+ "lotus_grid": {
+  "fields": {
+   "revenue": "84,300",
+   "cost_of_sales": "61,200",
+   "gross_profit": "23,100",
+   "operating_expenses": "14,900",
+   "finance_costs": "900",
+   "profit_before_tax": "7,300",
+   "tax": "1,200",
+   "net_profit": "6,100",
+   "non_current_assets": "18,400",
+   "cash": "9,600",
+   "current_assets": "37,100",
+   "total_assets": "55,500",
+   "current_liabilities": "21,300",
+   "non_current_liabilities": "6,200",
+   "total_liabilities": "27,500",
+   "equity": "28,000",
+   "opening_cash": "7,900",
+   "net_cash_change": "1,700",
+   "closing_cash": "9,600",
+   "opening_retained": "15,200",
+   "dividends": "2,000",
+   "closing_retained": "19,300",
+   "company_name": "Lotus Grid Trading Limited",
+   "registration_number": "F-1000231",
+   "incorporation_date": "2014-05-12",
+   "application_date": "2026-06-15",
+   "br_valid_until": "2026-09-30",
+   "declared_revenue": "HK$84,300,000",
+   "owners": [
+    {
+     "name": "Mei Hollow",
+     "percent": "60"
+    },
+    {
+     "name": "Tobin Ashgrove",
+     "percent": "40"
+    }
+   ],
+   "beneficial_owners": [
+    "Mei Hollow",
+    "Tobin Ashgrove"
+   ],
+   "directors_form": [
+    "Mei Hollow",
+    "Tobin Ashgrove"
+   ],
+   "related_party_declared": "No",
+   "currency_unit": "HK$'000",
+   "year_end": "2025-12-31",
+   "directors_accounts": [
+    "Mei Hollow",
+    "Tobin Ashgrove"
+   ],
+   "related_party_in_notes": "No",
+   "going_concern_doubt": "No",
+   "audit_opinion": "unmodified",
+   "audit_date": "2026-03-20"
+  },
+  "defects": []
+ },
+ "marble_quay": {
+  "fields": {
+   "revenue": "131,500",
+   "cost_of_sales": "98,400",
+   "gross_profit": "33,100",
+   "operating_expenses": "24,600",
+   "finance_costs": "2,100",
+   "profit_before_tax": "6,400",
+   "tax": "1,000",
+   "net_profit": "5,400",
+   "non_current_assets": "52,300",
+   "cash": "6,100",
+   "current_assets": "41,800",
+   "total_assets": "94,100",
+   "current_liabilities": "30,500",
+   "non_current_liabilities": "22,000",
+   "total_liabilities": "52,500",
+   "equity": "43,100",
+   "opening_cash": "8,200",
+   "net_cash_change": "(2,100)",
+   "closing_cash": "6,100",
+   "opening_retained": "20,300",
+   "dividends": "1,500",
+   "closing_retained": "24,200",
+   "company_name": "Marble Quay Logistics Limited",
+   "registration_number": "F-1000577",
+   "incorporation_date": "2011-02-28",
+   "application_date": "2026-06-15",
+   "br_valid_until": "2026-11-15",
+   "declared_revenue": "HK$152,000,000",
+   "owners": [
+    {
+     "name": "Orla Penhaligon",
+     "percent": "80"
+    },
+    {
+     "name": "Quay Staff Trust Nominee",
+     "percent": "20"
+    }
+   ],
+   "beneficial_owners": [
+    "Orla Penhaligon"
+   ],
+   "directors_form": [
+    "Orla Penhaligon",
+    "Jonas Whitlock"
+   ],
+   "related_party_declared": "No",
+   "currency_unit": "HK$'000",
+   "year_end": "2025-12-31",
+   "directors_accounts": [
+    "Orla Penhaligon",
+    "Jonas Whitlock"
+   ],
+   "related_party_in_notes": "No",
+   "going_concern_doubt": "No",
+   "audit_opinion": "unmodified",
+   "audit_date": "2026-04-02"
+  },
+  "defects": [
+   "F6",
+   "V1"
+  ]
+ },
+ "tern_bay": {
+  "fields": {
+   "revenue": "46,750",
+   "cost_of_sales": "30,900",
+   "gross_profit": "15,850",
+   "operating_expenses": "12,100",
+   "finance_costs": "450",
+   "profit_before_tax": "3,300",
+   "tax": "520",
+   "net_profit": "2,780",
+   "non_current_assets": "9,800",
+   "cash": "3,300",
+   "current_assets": "17,600",
+   "total_assets": "27,400",
+   "current_liabilities": "9,400",
+   "non_current_liabilities": "3,100",
+   "total_liabilities": "12,500",
+   "equity": "14,900",
+   "opening_cash": "2,500",
+   "net_cash_change": "800",
+   "closing_cash": "3,300",
+   "opening_retained": "6,900",
+   "dividends": "800",
+   "closing_retained": "8,880",
+   "company_name": "Tern Bay Foods Limited",
+   "registration_number": "F-1000819",
+   "incorporation_date": "2017-08-03",
+   "application_date": "2026-06-15",
+   "br_valid_until": "2026-08-31",
+   "declared_revenue": "HK$46,750,000",
+   "owners": [
+    {
+     "name": "Celia Marchbank",
+     "percent": "45"
+    },
+    {
+     "name": "Dorian Fenwick",
+     "percent": "30"
+    },
+    {
+     "name": "Ivo Larkspur",
+     "percent": "25"
+    }
+   ],
+   "beneficial_owners": [
+    "Celia Marchbank"
+   ],
+   "directors_form": [
+    "Celia Marchbank",
+    "Ivo Larkspur"
+   ],
+   "related_party_declared": "No",
+   "currency_unit": "HK$'000",
+   "year_end": "2025-12-31",
+   "directors_accounts": [
+    "Celia Marchbank",
+    "Dorian Fenwick"
+   ],
+   "related_party_in_notes": "No",
+   "going_concern_doubt": "No",
+   "audit_opinion": "unmodified",
+   "audit_date": "2026-03-31"
+  },
+  "defects": [
+   "V3",
+   "V4"
+  ]
+ },
+ "cobalt_finch": {
+  "fields": {
+   "revenue": "22,418,000",
+   "cost_of_sales": "17,906,000",
+   "gross_profit": "4,512,000",
+   "operating_expenses": "9,320,000",
+   "finance_costs": "1,204,000",
+   "profit_before_tax": "(6,012,000)",
+   "tax": "0",
+   "net_profit": "(6,012,000)",
+   "non_current_assets": "14,210,000",
+   "cash": "612,000",
+   "current_assets": "7,345,000",
+   "total_assets": "21,555,000",
+   "current_liabilities": "15,880,000",
+   "non_current_liabilities": "3,400,000",
+   "total_liabilities": "19,280,000",
+   "equity": "2,275,000",
+   "opening_cash": "2,944,000",
+   "net_cash_change": "(2,332,000)",
+   "closing_cash": "612,000",
+   "opening_retained": "1,120,000",
+   "dividends": "0",
+   "closing_retained": "(4,892,000)",
+   "company_name": "Cobalt Finch Robotics Limited",
+   "registration_number": "F-1001044",
+   "incorporation_date": "2019-01-21",
+   "application_date": "2026-06-15",
+   "br_valid_until": "2026-12-31",
+   "declared_revenue": "HK$22,418,000",
+   "owners": [
+    {
+     "name": "Rufus Tamsin",
+     "percent": "55"
+    },
+    {
+     "name": "Greta Holloway",
+     "percent": "45"
+    }
+   ],
+   "beneficial_owners": [
+    "Rufus Tamsin",
+    "Greta Holloway"
+   ],
+   "directors_form": [
+    "Rufus Tamsin",
+    "Greta Holloway"
+   ],
+   "related_party_declared": "No",
+   "currency_unit": "HK$",
+   "year_end": "2025-12-31",
+   "directors_accounts": [
+    "Rufus Tamsin",
+    "Greta Holloway"
+   ],
+   "related_party_in_notes": "No",
+   "going_concern_doubt": "Yes",
+   "audit_opinion": "qualified",
+   "audit_date": "2026-04-24"
+  },
+  "defects": [
+   "V6",
+   "V7",
+   "V11"
+  ]
+ },
+ "juniper_vale": {
+  "fields": {
+   "revenue": "318.4",
+   "cost_of_sales": "221.7",
+   "gross_profit": "96.7",
+   "operating_expenses": "61.3",
+   "finance_costs": "5.2",
+   "profit_before_tax": "30.2",
+   "tax": "4.9",
+   "net_profit": "25.3",
+   "non_current_assets": "140.6",
+   "cash": "33.2",
+   "current_assets": "121.5",
+   "total_assets": "262.1",
+   "current_liabilities": "77.4",
+   "non_current_liabilities": "49.8",
+   "total_liabilities": "127.2",
+   "equity": "134.9",
+   "opening_cash": "31.6",
+   "net_cash_change": "6.6",
+   "closing_cash": "38.2",
+   "opening_retained": "66.0",
+   "dividends": "10.0",
+   "closing_retained": "81.3",
+   "company_name": "Juniper Vale Health Limited",
+   "registration_number": "F-1001390",
+   "incorporation_date": "2013-10-09",
+   "application_date": "2026-06-15",
+   "br_valid_until": "2026-10-31",
+   "declared_revenue": "HK$318.4 million",
+   "owners": [
+    {
+     "name": "Anselm Crowhurst",
+     "percent": "50"
+    },
+    {
+     "name": "Vale Partners Nominee",
+     "percent": "25"
+    },
+    {
+     "name": "Petra Lindqvale",
+     "percent": "20"
+    }
+   ],
+   "beneficial_owners": [
+    "Anselm Crowhurst"
+   ],
+   "directors_form": [
+    "Anselm Crowhurst",
+    "Petra Lindqvale"
+   ],
+   "related_party_declared": "No",
+   "currency_unit": "HK$ million",
+   "year_end": "2025-09-30",
+   "directors_accounts": [
+    "Anselm Crowhurst",
+    "Petra Lindqvale"
+   ],
+   "related_party_in_notes": "Yes",
+   "going_concern_doubt": "No",
+   "audit_opinion": "unmodified",
+   "audit_date": "2026-01-15"
+  },
+  "defects": [
+   "F8",
+   "V2",
+   "V10"
+  ]
+ },
+ "sable_peak": {
+  "fields": {
+   "revenue": "207,900",
+   "cost_of_sales": "160,300",
+   "gross_profit": "47,600",
+   "operating_expenses": "30,200",
+   "finance_costs": "6,100",
+   "profit_before_tax": "11,300",
+   "tax": "1,900",
+   "net_profit": "9,400",
+   "non_current_assets": "133,000",
+   "cash": "14,700",
+   "current_assets": "71,200",
+   "total_assets": "204,200",
+   "current_liabilities": "52,600",
+   "non_current_liabilities": "61,000",
+   "total_liabilities": "113,600",
+   "equity": "90,600",
+   "opening_cash": "11,900",
+   "net_cash_change": "2,800",
+   "closing_cash": "14,700",
+   "opening_retained": "40,800",
+   "dividends": "3,000",
+   "closing_retained": "50,200",
+   "company_name": "Sable Peak Energy Limited",
+   "registration_number": null,
+   "incorporation_date": "2008-06-17",
+   "application_date": "2026-06-15",
+   "br_valid_until": "2026-02-28",
+   "declared_revenue": "HK$207,900,000",
+   "owners": [
+    {
+     "name": "Leocadia Thornby",
+     "percent": "70"
+    },
+    {
+     "name": "Emeric Stroud",
+     "percent": "30"
+    }
+   ],
+   "beneficial_owners": [
+    "Leocadia Thornby",
+    "Emeric Stroud"
+   ],
+   "directors_form": [
+    "Leocadia Thornby",
+    "Emeric Stroud"
+   ],
+   "related_party_declared": "No",
+   "currency_unit": "HK$'000",
+   "year_end": "2024-06-30",
+   "directors_accounts": [
+    "Leocadia Thornby",
+    "Emeric Stroud"
+   ],
+   "related_party_in_notes": "No",
+   "going_concern_doubt": "No",
+   "audit_opinion": "unmodified",
+   "audit_date": "2024-11-29"
+  },
+  "defects": [
+   "F9",
+   "V5",
+   "V8",
+   "V9"
+  ]
+ },
+ "opal_reef": {
+  "fields": {
+   "revenue": "96.1",
+   "cost_of_sales": "71.4",
+   "gross_profit": "24.7",
+   "operating_expenses": "26.9",
+   "finance_costs": "1.6",
+   "profit_before_tax": "(3.8)",
+   "tax": "0.0",
+   "net_profit": "(3.8)",
+   "non_current_assets": "44.2",
+   "cash": "7.5",
+   "current_assets": "39.9",
+   "total_assets": "84.1",
+   "current_liabilities": "24.3",
+   "non_current_liabilities": "15.7",
+   "total_liabilities": "40.0",
+   "equity": "44.1",
+   "opening_cash": "9.8",
+   "net_cash_change": "(2.3)",
+   "closing_cash": "7.5",
+   "opening_retained": "21.5",
+   "dividends": "0.0",
+   "closing_retained": "17.7",
+   "company_name": "Opal Reef Textiles Limited",
+   "registration_number": "F-1001672",
+   "incorporation_date": "2005-03-30",
+   "application_date": "2026-06-15",
+   "br_valid_until": "2027-01-31",
+   "declared_revenue": "HK$96.1 million",
+   "owners": [
+    {
+     "name": "Basil Quennell",
+     "percent": "34"
+    },
+    {
+     "name": "Hedda Ravensworth",
+     "percent": "33"
+    },
+    {
+     "name": "Osric Tolland",
+     "percent": "33"
+    }
+   ],
+   "beneficial_owners": [
+    "Basil Quennell",
+    "Hedda Ravensworth",
+    "Osric Tolland"
+   ],
+   "directors_form": [
+    "Basil Quennell",
+    "Hedda Ravensworth"
+   ],
+   "related_party_declared": "Yes",
+   "currency_unit": "HK$ million",
+   "year_end": "2025-12-31",
+   "directors_accounts": [
+    "Basil Quennell",
+    "Hedda Ravensworth"
+   ],
+   "related_party_in_notes": "Yes",
+   "going_concern_doubt": "No",
+   "audit_opinion": "unmodified",
+   "audit_date": "2026-03-27"
+  },
+  "defects": []
+ },
+ "quill_harbour": {
+  "fields": {
+   "revenue": "58,200",
+   "cost_of_sales": "35,700",
+   "gross_profit": "23,500",
+   "operating_expenses": "16,800",
+   "finance_costs": "700",
+   "profit_before_tax": "6,000",
+   "tax": "800",
+   "net_profit": "5,200",
+   "non_current_assets": "12,600",
+   "cash": "5,900",
+   "current_assets": "21,400",
+   "total_assets": "34,000",
+   "current_liabilities": "13,900",
+   "non_current_liabilities": "4,200",
+   "total_liabilities": "18,100",
+   "equity": "15,900",
+   "opening_cash": "4,300",
+   "net_cash_change": "1,600",
+   "closing_cash": "5,900",
+   "opening_retained": "8,100",
+   "dividends": "1,200",
+   "closing_retained": "12,100",
+   "company_name": "Quill Harbour Media Limited",
+   "registration_number": "F-1001958",
+   "incorporation_date": "2020-11-05",
+   "application_date": "2026-06-15",
+   "br_valid_until": "2026-07-31",
+   "declared_revenue": "HK$58,200,000",
+   "owners": [
+    {
+     "name": "Sunniva Prowse",
+     "percent": "74"
+    },
+    {
+     "name": "Caspian Yarrow",
+     "percent": "26"
+    }
+   ],
+   "beneficial_owners": [
+    "Sunniva Prowse"
+   ],
+   "directors_form": [
+    "Sunniva Prowse",
+    "Caspian Yarrow"
+   ],
+   "related_party_declared": "No",
+   "currency_unit": "HK$'000",
+   "year_end": "2025-12-31",
+   "directors_accounts": [
+    "Sunniva Prowse",
+    "Caspian Yarrow"
+   ],
+   "related_party_in_notes": "No",
+   "going_concern_doubt": "No",
+   "audit_opinion": "unmodified",
+   "audit_date": "2026-05-08"
+  },
+  "defects": [
+   "F1",
+   "V3"
+  ]
+ }
+}
