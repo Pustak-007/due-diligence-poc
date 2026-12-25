@@ -1,0 +1,1809 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "served_by": [
+  "gemini-3.1-flash-lite"
+ ],
+ "dates": [
+  "2026-12-25"
+ ],
+ "recorded_calls": 33,
+ "splits": {
+  "dev": {
+   "fixed-label parser": {
+    "tp": 4,
+    "fp": 0,
+    "fn": 0,
+    "tn": 56,
+    "cannot_check": 11,
+    "packs_exact": 2,
+    "precision": 1.0,
+    "recall": 1.0,
+    "fields_right": 95,
+    "fields": 117
+   },
+   "LLM only": {
+    "tp": 3,
+    "fp": 1,
+    "fn": 1,
+    "tn": 55,
+    "cannot_check": 0,
+    "packs_exact": 1,
+    "precision": 0.75,
+    "recall": 0.75
+   },
+   "LLM + Python checks": {
+    "tp": 4,
+    "fp": 0,
+    "fn": 0,
+    "tn": 56,
+    "cannot_check": 0,
+    "packs_exact": 3,
+    "precision": 1.0,
+    "recall": 1.0,
+    "fields_right": 117,
+    "fields": 117
+   }
+  },
+  "test": {
+   "fixed-label parser": {
+    "tp": 10,
+    "fp": 0,
+    "fn": 2,
+    "tn": 88,
+    "cannot_check": 33,
+    "packs_exact": 2,
+    "precision": 1.0,
+    "recall": 0.8333333333333334,
+    "fields_right": 129,
+    "fields": 195
+   },
+   "LLM only": {
+    "tp": 10,
+    "fp": 4,
+    "fn": 2,
+    "tn": 84,
+    "cannot_check": 0,
+    "packs_exact": 1,
+    "precision": 0.7142857142857143,
+    "recall": 0.8333333333333334
+   },
+   "LLM + Python checks": {
+    "tp": 12,
+    "fp": 0,
+    "fn": 0,
+    "tn": 88,
+    "cannot_check": 0,
+    "packs_exact": 5,
+    "precision": 1.0,
+    "recall": 1.0,
+    "fields_right": 195,
+    "fields": 195
+   }
+  }
+ },
+ "checks": {
+  "fixed-label parser": {
+   "lotus_grid": {
+    "F1": "pass",
+    "F2": "pass",
+    "F3": "pass",
+    "F4": "pass",
+    "F5": "pass",
+    "F6": "pass",
+    "F7": "pass",
+    "F8": "pass",
+    "F9": "pass",
+    "V1": "pass",
+    "V2": "pass",
+    "V3": "pass",
+    "V4": "pass",
+    "V5": "pass",
+    "V6": "pass",
+    "V7": "pass",
+    "V8": "pass",
+    "V9": "pass",
+    "V10": "pass",
+    "V11": "pass"
+   },
+   "marble_quay": {
+    "F1": "pass",
+    "F2": "pass",
+    "F3": "pass",
+    "F4": "pass",
+    "F5": "pass",
+    "F6": "fail",
+    "F7": "pass",
+    "F8": "pass",
+    "F9": "pass",
+    "V1": "fail",
+    "V2": "pass",
+    "V3": "pass",
+    "V4": "pass",
+    "V5": "pass",
+    "V6": "pass",
+    "V7": "pass",
+    "V8": "pass",
+    "V9": "pass",
+    "V10": "pass",
+    "V11": "pass"
+   },
+   "tern_bay": {
+    "F1": "cannot_check",
+    "F2": "cannot_check",
+    "F3": "cannot_check",
+    "F4": "cannot_check",
+    "F5": "cannot_check",
+    "F6": "cannot_check",
+    "F7": "cannot_check",
+    "F8": "cannot_check",
+    "F9": "cannot_check",
+    "V1": "cannot_check",
+    "V2": "pass",
+    "V3": "fail",
+    "V4": "fail",
+    "V5": "pass",
+    "V6": "pass",
+    "V7": "pass",
+    "V8": "pass",
+    "V9": "pass",
+    "V10": "pass",
+    "V11": "cannot_check"
+   },
+   "cobalt_finch": {
+    "F1": "cannot_check",
+    "F2": "cannot_check",
+    "F3": "cannot_check",
+    "F4": "cannot_check",
+    "F5": "cannot_check",
+    "F6": "cannot_check",
+    "F7": "cannot_check",
+    "F8": "cannot_check",
+    "F9": "cannot_check",
+    "V1": "cannot_check",
+    "V2": "pass",
+    "V3": "pass",
+    "V4": "pass",
+    "V5": "pass",
+    "V6": "fail",
+    "V7": "fail",
+    "V8": "pass",
+    "V9": "pass",
+    "V10": "pass",
+    "V11": "cannot_check"
+   },
+   "juniper_vale": {
+    "F1": "pass",
+    "F2": "pass",
+    "F3": "pass",
+    "F4": "pass",
+    "F5": "pass",
+    "F6": "pass",
+    "F7": "pass",
+    "F8": "fail",
+    "F9": "pass",
+    "V1": "pass",
+    "V2": "fail",
+    "V3": "pass",
+    "V4": "pass",
+    "V5": "pass",
+    "V6": "pass",
+    "V7": "pass",
+    "V8": "pass",
+    "V9": "pass",
+    "V10": "fail",
+    "V11": "pass"
+   },
+   "sable_peak": {
+    "F1": "pass",
+    "F2": "pass",
+    "F3": "pass",
+    "F4": "pass",
+    "F5": "pass",
+    "F6": "pass",
+    "F7": "pass",
+    "F8": "pass",
+    "F9": "fail",
+    "V1": "pass",
+    "V2": "pass",
+    "V3": "pass",
+    "V4": "pass",
+    "V5": "fail",
+    "V6": "pass",
+    "V7": "pass",
+    "V8": "fail",
+    "V9": "fail",
+    "V10": "pass",
+    "V11": "pass"
+   },
+   "opal_reef": {
+    "F1": "cannot_check",
+    "F2": "cannot_check",
+    "F3": "cannot_check",
+    "F4": "cannot_check",
+    "F5": "cannot_check",
+    "F6": "cannot_check",
+    "F7": "cannot_check",
+    "F8": "cannot_check",
+    "F9": "cannot_check",
+    "V1": "cannot_check",
+    "V2": "pass",
+    "V3": "pass",
+    "V4": "pass",
+    "V5": "pass",
+    "V6": "pass",
+    "V7": "pass",
+    "V8": "pass",
+    "V9": "pass",
+    "V10": "pass",
+    "V11": "cannot_check"
+   },
+   "quill_harbour": {
+    "F1": "cannot_check",
+    "F2": "cannot_check",
+    "F3": "cannot_check",
+    "F4": "cannot_check",
+    "F5": "cannot_check",
+    "F6": "cannot_check",
+    "F7": "cannot_check",
+    "F8": "cannot_check",
+    "F9": "cannot_check",
+    "V1": "cannot_check",
+    "V2": "pass",
+    "V3": "fail",
+    "V4": "pass",
+    "V5": "pass",
+    "V6": "pass",
+    "V7": "pass",
+    "V8": "pass",
+    "V9": "pass",
+    "V10": "pass",
+    "V11": "cannot_check"
+   }
+  },
+  "LLM only": {
+   "lotus_grid": {
+    "F1": "pass",
+    "F2": "pass",
+    "F3": "pass",
+    "F4": "pass",
+    "F5": "pass",
+    "F6": "pass",
+    "F7": "pass",
+    "F8": "pass",
+    "F9": "pass",
+    "V1": "pass",
+    "V2": "pass",
+    "V3": "pass",
+    "V4": "pass",
+    "V5": "pass",
+    "V6": "pass",
+    "V7": "pass",
+    "V8": "pass",
+    "V9": "pass",
+    "V10": "pass",
+    "V11": "pass"
+   },
+   "marble_quay": {
+    "F1": "pass",
+    "F2": "pass",
+    "F3": "pass",
+    "F4": "pass",
+    "F5": "pass",
+    "F6": "pass",
+    "F7": "pass",
+    "F8": "pass",
+    "F9": "pass",
+    "V1": "fail",
+    "V2": "pass",
+    "V3": "pass",
+    "V4": "pass",
+    "V5": "pass",
+    "V6": "pass",
+    "V7": "pass",
+    "V8": "pass",
+    "V9": "pass",
+    "V10": "pass",
+    "V11": "pass"
+   },
+   "tern_bay": {
+    "F1": "pass",
+    "F2": "pass",
+    "F3": "pass",
+    "F4": "pass",
+    "F5": "pass",
+    "F6": "pass",
+    "F7": "pass",
+    "F8": "pass",
+    "F9": "fail",
+    "V1": "pass",
+    "V2": "pass",
+    "V3": "fail",
+    "V4": "fail",
+    "V5": "pass",
+    "V6": "pass",
+    "V7": "pass",
+    "V8": "pass",
+    "V9": "pass",
+    "V10": "pass",
+    "V11": "pass"
+   },
+   "cobalt_finch": {
+    "F1": "pass",
+    "F2": "pass",
+    "F3": "pass",
+    "F4": "pass",
+    "F5": "pass",
+    "F6": "pass",
+    "F7": "pass",
+    "F8": "pass",
+    "F9": "pass",
+    "V1": "pass",
+    "V2": "pass",
+    "V3": "pass",
+    "V4": "pass",
+    "V5": "pass",
+    "V6": "fail",
+    "V7": "fail",
+    "V8": "pass",
+    "V9": "pass",
+    "V10": "pass",
+    "V11": "fail"
+   },
+   "juniper_vale": {
+    "F1": "pass",
+    "F2": "pass",
+    "F3": "pass",
+    "F4": "pass",
+    "F5": "pass",
+    "F6": "pass",
+    "F7": "pass",
+    "F8": "fail",
+    "F9": "fail",
+    "V1": "pass",
+    "V2": "fail",
+    "V3": "fail",
+    "V4": "pass",
+    "V5": "pass",
+    "V6": "pass",
+    "V7": "pass",
+    "V8": "pass",
+    "V9": "pass",
+    "V10": "fail",
+    "V11": "pass"
+   },
+   "sable_peak": {
+    "F1": "pass",
+    "F2": "pass",
+    "F3": "pass",
+    "F4": "pass",
+    "F5": "pass",
+    "F6": "pass",
+    "F7": "pass",
+    "F8": "pass",
+    "F9": "pass",
+    "V1": "pass",
+    "V2": "pass",
+    "V3": "pass",
+    "V4": "pass",
+    "V5": "fail",
+    "V6": "pass",
+    "V7": "pass",
+    "V8": "pass",
+    "V9": "fail",
+    "V10": "pass",
+    "V11": "pass"
+   },
+   "opal_reef": {
+    "F1": "pass",
+    "F2": "pass",
+    "F3": "pass",
+    "F4": "pass",
+    "F5": "pass",
+    "F6": "pass",
+    "F7": "pass",
+    "F8": "pass",
+    "F9": "pass",
+    "V1": "pass",
+    "V2": "pass",
+    "V3": "pass",
+    "V4": "pass",
+    "V5": "pass",
+    "V6": "pass",
+    "V7": "pass",
+    "V8": "pass",
+    "V9": "pass",
+    "V10": "pass",
+    "V11": "fail"
+   },
+   "quill_harbour": {
+    "F1": "fail",
+    "F2": "pass",
+    "F3": "pass",
+    "F4": "pass",
+    "F5": "pass",
+    "F6": "pass",
+    "F7": "pass",
+    "F8": "pass",
+    "F9": "fail",
+    "V1": "pass",
+    "V2": "pass",
+    "V3": "fail",
+    "V4": "pass",
+    "V5": "pass",
+    "V6": "pass",
+    "V7": "pass",
+    "V8": "pass",
+    "V9": "pass",
+    "V10": "pass",
+    "V11": "pass"
+   }
+  },
+  "LLM + Python checks": {
+   "lotus_grid": {
+    "F1": "pass",
+    "F2": "pass",
+    "F3": "pass",
+    "F4": "pass",
+    "F5": "pass",
+    "F6": "pass",
+    "F7": "pass",
+    "F8": "pass",
+    "F9": "pass",
+    "V1": "pass",
+    "V2": "pass",
+    "V3": "pass",
+    "V4": "pass",
+    "V5": "pass",
+    "V6": "pass",
+    "V7": "pass",
+    "V8": "pass",
+    "V9": "pass",
+    "V10": "pass",
+    "V11": "pass"
+   },
+   "marble_quay": {
+    "F1": "pass",
+    "F2": "pass",
+    "F3": "pass",
+    "F4": "pass",
+    "F5": "pass",
+    "F6": "fail",
+    "F7": "pass",
+    "F8": "pass",
+    "F9": "pass",
+    "V1": "fail",
+    "V2": "pass",
+    "V3": "pass",
+    "V4": "pass",
+    "V5": "pass",
+    "V6": "pass",
+    "V7": "pass",
+    "V8": "pass",
+    "V9": "pass",
+    "V10": "pass",
+    "V11": "pass"
+   },
+   "tern_bay": {
+    "F1": "pass",
+    "F2": "pass",
+    "F3": "pass",
+    "F4": "pass",
+    "F5": "pass",
+    "F6": "pass",
+    "F7": "pass",
+    "F8": "pass",
+    "F9": "pass",
+    "V1": "pass",
+    "V2": "pass",
+    "V3": "fail",
+    "V4": "fail",
+    "V5": "pass",
+    "V6": "pass",
+    "V7": "pass",
+    "V8": "pass",
+    "V9": "pass",
+    "V10": "pass",
+    "V11": "pass"
+   },
+   "cobalt_finch": {
+    "F1": "pass",
+    "F2": "pass",
+    "F3": "pass",
+    "F4": "pass",
+    "F5": "pass",
+    "F6": "pass",
+    "F7": "pass",
+    "F8": "pass",
+    "F9": "pass",
+    "V1": "pass",
+    "V2": "pass",
+    "V3": "pass",
+    "V4": "pass",
+    "V5": "pass",
+    "V6": "fail",
+    "V7": "fail",
+    "V8": "pass",
+    "V9": "pass",
+    "V10": "pass",
+    "V11": "fail"
+   },
+   "juniper_vale": {
+    "F1": "pass",
+    "F2": "pass",
+    "F3": "pass",
+    "F4": "pass",
+    "F5": "pass",
+    "F6": "pass",
+    "F7": "pass",
+    "F8": "fail",
+    "F9": "pass",
+    "V1": "pass",
+    "V2": "fail",
+    "V3": "pass",
+    "V4": "pass",
+    "V5": "pass",
+    "V6": "pass",
+    "V7": "pass",
+    "V8": "pass",
+    "V9": "pass",
+    "V10": "fail",
+    "V11": "pass"
+   },
+   "sable_peak": {
+    "F1": "pass",
+    "F2": "pass",
+    "F3": "pass",
+    "F4": "pass",
+    "F5": "pass",
+    "F6": "pass",
+    "F7": "pass",
+    "F8": "pass",
+    "F9": "fail",
+    "V1": "pass",
+    "V2": "pass",
+    "V3": "pass",
+    "V4": "pass",
+    "V5": "fail",
+    "V6": "pass",
+    "V7": "pass",
+    "V8": "fail",
+    "V9": "fail",
+    "V10": "pass",
+    "V11": "pass"
+   },
+   "opal_reef": {
+    "F1": "pass",
+    "F2": "pass",
+    "F3": "pass",
+    "F4": "pass",
+    "F5": "pass",
+    "F6": "pass",
+    "F7": "pass",
+    "F8": "pass",
+    "F9": "pass",
+    "V1": "pass",
+    "V2": "pass",
+    "V3": "pass",
+    "V4": "pass",
+    "V5": "pass",
+    "V6": "pass",
+    "V7": "pass",
+    "V8": "pass",
+    "V9": "pass",
+    "V10": "pass",
+    "V11": "pass"
+   },
+   "quill_harbour": {
+    "F1": "fail",
+    "F2": "pass",
+    "F3": "pass",
+    "F4": "pass",
+    "F5": "pass",
+    "F6": "pass",
+    "F7": "pass",
+    "F8": "pass",
+    "F9": "pass",
+    "V1": "pass",
+    "V2": "pass",
+    "V3": "fail",
+    "V4": "pass",
+    "V5": "pass",
+    "V6": "pass",
+    "V7": "pass",
+    "V8": "pass",
+    "V9": "pass",
+    "V10": "pass",
+    "V11": "pass"
+   }
+  }
+ },
+ "reviews": {
+  "lotus_grid": {
+   "pack": "lotus_grid",
+   "fields": {
+    "company_name": "Lotus Grid Trading Limited",
+    "registration_number": "F-1000231",
+    "incorporation_date": "2014-05-12",
+    "application_date": "2026-06-15",
+    "br_valid_until": "2026-09-30",
+    "declared_revenue": "HK$84,300,000",
+    "owners": [
+     {
+      "name": "Mei Hollow",
+      "percent": "60%"
+     },
+     {
+      "name": "Tobin Ashgrove",
+      "percent": "40%"
+     }
+    ],
+    "beneficial_owners": [
+     "Mei Hollow",
+     "Tobin Ashgrove"
+    ],
+    "directors_form": [
+     "Mei Hollow",
+     "Tobin Ashgrove"
+    ],
+    "related_party_declared": "No",
+    "currency_unit": "HK$'000",
+    "year_end": "2025-12-31",
+    "revenue": "84,300",
+    "cost_of_sales": "61,200",
+    "gross_profit": "23,100",
+    "operating_expenses": "14,900",
+    "finance_costs": "900",
+    "profit_before_tax": "7,300",
+    "tax": "1,200",
+    "net_profit": "6,100",
+    "non_current_assets": "18,400",
+    "cash": "9,600",
+    "current_assets": "37,100",
+    "total_assets": "55,500",
+    "current_liabilities": "21,300",
+    "non_current_liabilities": "6,200",
+    "total_liabilities": "27,500",
+    "equity": "28,000",
+    "opening_cash": "7,900",
+    "net_cash_change": "1,700",
+    "closing_cash": "9,600",
+    "opening_retained": "15,200",
+    "dividends": "2,000",
+    "closing_retained": "19,300",
+    "directors_accounts": [
+     "Mei Hollow",
+     "Tobin Ashgrove"
+    ],
+    "related_party_in_notes": "No",
+    "going_concern_doubt": "No",
+    "audit_opinion": "unmodified",
+    "audit_date": "2026-03-20"
+   },
+   "rejected": [],
+   "checks": {
+    "F1": {
+     "result": "pass",
+     "detail": "calculated 23,100.0, stated 23,100.0"
+    },
+    "F2": {
+     "result": "pass",
+     "detail": "calculated 7,300.0, stated 7,300.0"
+    },
+    "F3": {
+     "result": "pass",
+     "detail": "calculated 6,100.0, stated 6,100.0"
+    },
+    "F4": {
+     "result": "pass",
+     "detail": "calculated 55,500.0, stated 55,500.0"
+    },
+    "F5": {
+     "result": "pass",
+     "detail": "calculated 27,500.0, stated 27,500.0"
+    },
+    "F6": {
+     "result": "pass",
+     "detail": "calculated 55,500.0, stated 55,500.0"
+    },
+    "F7": {
+     "result": "pass",
+     "detail": "calculated 9,600.0, stated 9,600.0"
+    },
+    "F8": {
+     "result": "pass",
+     "detail": "calculated 9,600.0, stated 9,600.0"
+    },
+    "F9": {
+     "result": "pass",
+     "detail": "calculated 19,300.0, stated 19,300.0"
+    },
+    "V1": {
+     "result": "pass",
+     "detail": "form HK$84,300,000, accounts HK$84,300,000"
+    },
+    "V2": {
+     "result": "pass",
+     "detail": "total 100%"
+    },
+    "V3": {
+     "result": "pass",
+     "detail": "2 holder(s) above 25%"
+    },
+    "V4": {
+     "result": "pass",
+     "detail": "same names"
+    },
+    "V5": {
+     "result": "pass",
+     "detail": "all given"
+    },
+    "V6": {
+     "result": "pass",
+     "detail": "unmodified"
+    },
+    "V7": {
+     "result": "pass",
+     "detail": "doubt stated: No"
+    },
+    "V8": {
+     "result": "pass",
+     "detail": "6 months"
+    },
+    "V9": {
+     "result": "pass",
+     "detail": "valid until 2026-09-30"
+    },
+    "V10": {
+     "result": "pass",
+     "detail": "form No, notes No"
+    },
+    "V11": {
+     "result": "pass",
+     "detail": "ratio 1.74"
+    }
+   },
+   "route": "Ready for officer review"
+  },
+  "marble_quay": {
+   "pack": "marble_quay",
+   "fields": {
+    "company_name": "Marble Quay Logistics Limited",
+    "registration_number": "F-1000577",
+    "incorporation_date": "2011-02-28",
+    "application_date": "2026-06-15",
+    "br_valid_until": "2026-11-15",
+    "declared_revenue": "HK$152,000,000",
+    "owners": [
+     {
+      "name": "Orla Penhaligon",
+      "percent": "80%"
+     },
+     {
+      "name": "Quay Staff Trust Nominee",
+      "percent": "20%"
+     }
+    ],
+    "beneficial_owners": [
+     "Orla Penhaligon"
+    ],
+    "directors_form": [
+     "Orla Penhaligon",
+     "Jonas Whitlock"
+    ],
+    "related_party_declared": "No",
+    "currency_unit": "HK$'000",
+    "year_end": "2025-12-31",
+    "revenue": "131,500",
+    "cost_of_sales": "98,400",
+    "gross_profit": "33,100",
+    "operating_expenses": "24,600",
+    "finance_costs": "2,100",
+    "profit_before_tax": "6,400",
+    "tax": "1,000",
+    "net_profit": "5,400",
+    "non_current_assets": "52,300",
+    "cash": "6,100",
+    "current_assets": "41,800",
+    "total_assets": "94,100",
+    "current_liabilities": "30,500",
+    "non_current_liabilities": "22,000",
+    "total_liabilities": "52,500",
+    "equity": "43,100",
+    "opening_cash": "8,200",
+    "net_cash_change": "(2,100)",
+    "closing_cash": "6,100",
+    "opening_retained": "20,300",
+    "dividends": "1,500",
+    "closing_retained": "24,200",
+    "directors_accounts": [
+     "Orla Penhaligon",
+     "Jonas Whitlock"
+    ],
+    "related_party_in_notes": "No",
+    "going_concern_doubt": "No",
+    "audit_opinion": "unmodified",
+    "audit_date": "2026-04-02"
+   },
+   "rejected": [],
+   "checks": {
+    "F1": {
+     "result": "pass",
+     "detail": "calculated 33,100.0, stated 33,100.0"
+    },
+    "F2": {
+     "result": "pass",
+     "detail": "calculated 6,400.0, stated 6,400.0"
+    },
+    "F3": {
+     "result": "pass",
+     "detail": "calculated 5,400.0, stated 5,400.0"
+    },
+    "F4": {
+     "result": "pass",
+     "detail": "calculated 94,100.0, stated 94,100.0"
+    },
+    "F5": {
+     "result": "pass",
+     "detail": "calculated 52,500.0, stated 52,500.0"
+    },
+    "F6": {
+     "result": "fail",
+     "detail": "calculated 95,600.0, stated 94,100.0"
+    },
+    "F7": {
+     "result": "pass",
+     "detail": "calculated 6,100.0, stated 6,100.0"
+    },
+    "F8": {
+     "result": "pass",
+     "detail": "calculated 6,100.0, stated 6,100.0"
+    },
+    "F9": {
+     "result": "pass",
+     "detail": "calculated 24,200.0, stated 24,200.0"
+    },
+    "V1": {
+     "result": "fail",
+     "detail": "form HK$152,000,000, accounts HK$131,500,000"
+    },
+    "V2": {
+     "result": "pass",
+     "detail": "total 100%"
+    },
+    "V3": {
+     "result": "pass",
+     "detail": "1 holder(s) above 25%"
+    },
+    "V4": {
+     "result": "pass",
+     "detail": "same names"
+    },
+    "V5": {
+     "result": "pass",
+     "detail": "all given"
+    },
+    "V6": {
+     "result": "pass",
+     "detail": "unmodified"
+    },
+    "V7": {
+     "result": "pass",
+     "detail": "doubt stated: No"
+    },
+    "V8": {
+     "result": "pass",
+     "detail": "6 months"
+    },
+    "V9": {
+     "result": "pass",
+     "detail": "valid until 2026-11-15"
+    },
+    "V10": {
+     "result": "pass",
+     "detail": "form No, notes No"
+    },
+    "V11": {
+     "result": "pass",
+     "detail": "ratio 1.37"
+    }
+   },
+   "route": "Escalate to senior reviewer"
+  },
+  "tern_bay": {
+   "pack": "tern_bay",
+   "fields": {
+    "company_name": "Tern Bay Foods Limited",
+    "registration_number": "F-1000819",
+    "incorporation_date": "2017-08-03",
+    "application_date": "2026-06-15",
+    "br_valid_until": "2026-08-31",
+    "declared_revenue": "HK$46,750,000",
+    "owners": [
+     {
+      "name": "Celia Marchbank",
+      "percent": "45%"
+     },
+     {
+      "name": "Dorian Fenwick",
+      "percent": "30%"
+     },
+     {
+      "name": "Ivo Larkspur",
+      "percent": "25%"
+     }
+    ],
+    "beneficial_owners": [
+     "Celia Marchbank"
+    ],
+    "directors_form": [
+     "Celia Marchbank",
+     "Ivo Larkspur"
+    ],
+    "related_party_declared": "No",
+    "currency_unit": "HK$'000",
+    "year_end": "2025-12-31",
+    "revenue": "46,750",
+    "cost_of_sales": "30,900",
+    "gross_profit": "15,850",
+    "operating_expenses": "12,100",
+    "finance_costs": "450",
+    "profit_before_tax": "3,300",
+    "tax": "520",
+    "net_profit": "2,780",
+    "non_current_assets": "9,800",
+    "cash": "3,300",
+    "current_assets": "17,600",
+    "total_assets": "27,400",
+    "current_liabilities": "9,400",
+    "non_current_liabilities": "3,100",
+    "total_liabilities": "12,500",
+    "equity": "14,900",
+    "opening_cash": "2,500",
+    "net_cash_change": "800",
+    "closing_cash": "3,300",
+    "opening_retained": "6,900",
+    "dividends": "800",
+    "closing_retained": "8,880",
+    "directors_accounts": [
+     "Celia Marchbank",
+     "Dorian Fenwick"
+    ],
+    "related_party_in_notes": "No",
+    "going_concern_doubt": "No",
+    "audit_opinion": "unmodified",
+    "audit_date": "2026-03-31"
+   },
+   "rejected": [],
+   "checks": {
+    "F1": {
+     "result": "pass",
+     "detail": "calculated 15,850.0, stated 15,850.0"
+    },
+    "F2": {
+     "result": "pass",
+     "detail": "calculated 3,300.0, stated 3,300.0"
+    },
+    "F3": {
+     "result": "pass",
+     "detail": "calculated 2,780.0, stated 2,780.0"
+    },
+    "F4": {
+     "result": "pass",
+     "detail": "calculated 27,400.0, stated 27,400.0"
+    },
+    "F5": {
+     "result": "pass",
+     "detail": "calculated 12,500.0, stated 12,500.0"
+    },
+    "F6": {
+     "result": "pass",
+     "detail": "calculated 27,400.0, stated 27,400.0"
+    },
+    "F7": {
+     "result": "pass",
+     "detail": "calculated 3,300.0, stated 3,300.0"
+    },
+    "F8": {
+     "result": "pass",
+     "detail": "calculated 3,300.0, stated 3,300.0"
+    },
+    "F9": {
+     "result": "pass",
+     "detail": "calculated 8,880.0, stated 8,880.0"
+    },
+    "V1": {
+     "result": "pass",
+     "detail": "form HK$46,750,000, accounts HK$46,750,000"
+    },
+    "V2": {
+     "result": "pass",
+     "detail": "total 100%"
+    },
+    "V3": {
+     "result": "fail",
+     "detail": "not declared: Dorian Fenwick"
+    },
+    "V4": {
+     "result": "fail",
+     "detail": "differ on: dorian fenwick, ivo larkspur"
+    },
+    "V5": {
+     "result": "pass",
+     "detail": "all given"
+    },
+    "V6": {
+     "result": "pass",
+     "detail": "unmodified"
+    },
+    "V7": {
+     "result": "pass",
+     "detail": "doubt stated: No"
+    },
+    "V8": {
+     "result": "pass",
+     "detail": "6 months"
+    },
+    "V9": {
+     "result": "pass",
+     "detail": "valid until 2026-08-31"
+    },
+    "V10": {
+     "result": "pass",
+     "detail": "form No, notes No"
+    },
+    "V11": {
+     "result": "pass",
+     "detail": "ratio 1.87"
+    }
+   },
+   "route": "Escalate to senior reviewer"
+  },
+  "cobalt_finch": {
+   "pack": "cobalt_finch",
+   "fields": {
+    "company_name": "Cobalt Finch Robotics Limited",
+    "registration_number": "F-1001044",
+    "incorporation_date": "2019-01-21",
+    "application_date": "2026-06-15",
+    "br_valid_until": "2026-12-31",
+    "declared_revenue": "HK$22,418,000",
+    "owners": [
+     {
+      "name": "Rufus Tamsin",
+      "percent": "55%"
+     },
+     {
+      "name": "Greta Holloway",
+      "percent": "45%"
+     }
+    ],
+    "beneficial_owners": [
+     "Rufus Tamsin",
+     "Greta Holloway"
+    ],
+    "directors_form": [
+     "Rufus Tamsin",
+     "Greta Holloway"
+    ],
+    "related_party_declared": "No",
+    "currency_unit": "HK$",
+    "year_end": "2025-12-31",
+    "revenue": "22,418,000",
+    "cost_of_sales": "17,906,000",
+    "gross_profit": "4,512,000",
+    "operating_expenses": "9,320,000",
+    "finance_costs": "1,204,000",
+    "profit_before_tax": "(6,012,000)",
+    "tax": "0",
+    "net_profit": "(6,012,000)",
+    "non_current_assets": "14,210,000",
+    "cash": "612,000",
+    "current_assets": "7,345,000",
+    "total_assets": "21,555,000",
+    "current_liabilities": "15,880,000",
+    "non_current_liabilities": "3,400,000",
+    "total_liabilities": "19,280,000",
+    "equity": "2,275,000",
+    "opening_cash": "2,944,000",
+    "net_cash_change": "(2,332,000)",
+    "closing_cash": "612,000",
+    "opening_retained": "1,120,000",
+    "dividends": "0",
+    "closing_retained": "(4,892,000)",
+    "directors_accounts": [
+     "Rufus Tamsin",
+     "Greta Holloway"
+    ],
+    "related_party_in_notes": "No",
+    "going_concern_doubt": "Yes",
+    "audit_opinion": "qualified",
+    "audit_date": "2026-04-24"
+   },
+   "rejected": [],
+   "checks": {
+    "F1": {
+     "result": "pass",
+     "detail": "calculated 4,512,000.0, stated 4,512,000.0"
+    },
+    "F2": {
+     "result": "pass",
+     "detail": "calculated -6,012,000.0, stated -6,012,000.0"
+    },
+    "F3": {
+     "result": "pass",
+     "detail": "calculated -6,012,000.0, stated -6,012,000.0"
+    },
+    "F4": {
+     "result": "pass",
+     "detail": "calculated 21,555,000.0, stated 21,555,000.0"
+    },
+    "F5": {
+     "result": "pass",
+     "detail": "calculated 19,280,000.0, stated 19,280,000.0"
+    },
+    "F6": {
+     "result": "pass",
+     "detail": "calculated 21,555,000.0, stated 21,555,000.0"
+    },
+    "F7": {
+     "result": "pass",
+     "detail": "calculated 612,000.0, stated 612,000.0"
+    },
+    "F8": {
+     "result": "pass",
+     "detail": "calculated 612,000.0, stated 612,000.0"
+    },
+    "F9": {
+     "result": "pass",
+     "detail": "calculated -4,892,000.0, stated -4,892,000.0"
+    },
+    "V1": {
+     "result": "pass",
+     "detail": "form HK$22,418,000, accounts HK$22,418,000"
+    },
+    "V2": {
+     "result": "pass",
+     "detail": "total 100%"
+    },
+    "V3": {
+     "result": "pass",
+     "detail": "2 holder(s) above 25%"
+    },
+    "V4": {
+     "result": "pass",
+     "detail": "same names"
+    },
+    "V5": {
+     "result": "pass",
+     "detail": "all given"
+    },
+    "V6": {
+     "result": "fail",
+     "detail": "qualified"
+    },
+    "V7": {
+     "result": "fail",
+     "detail": "doubt stated: Yes"
+    },
+    "V8": {
+     "result": "pass",
+     "detail": "6 months"
+    },
+    "V9": {
+     "result": "pass",
+     "detail": "valid until 2026-12-31"
+    },
+    "V10": {
+     "result": "pass",
+     "detail": "form No, notes No"
+    },
+    "V11": {
+     "result": "fail",
+     "detail": "ratio 0.46"
+    }
+   },
+   "route": "Escalate to senior reviewer"
+  },
+  "juniper_vale": {
+   "pack": "juniper_vale",
+   "fields": {
+    "company_name": "Juniper Vale Health Limited",
+    "registration_number": "F-1001390",
+    "incorporation_date": "2013-10-09",
+    "application_date": "2026-06-15",
+    "br_valid_until": "2026-10-31",
+    "declared_revenue": "HK$318.4 million",
+    "owners": [
+     {
+      "name": "Anselm Crowhurst",
+      "percent": "50%"
+     },
+     {
+      "name": "Vale Partners Nominee",
+      "percent": "25%"
+     },
+     {
+      "name": "Petra Lindqvale",
+      "percent": "20%"
+     }
+    ],
+    "beneficial_owners": [
+     "Anselm Crowhurst"
+    ],
+    "directors_form": [
+     "Anselm Crowhurst",
+     "Petra Lindqvale"
+    ],
+    "related_party_declared": "No",
+    "currency_unit": "HK$ million",
+    "year_end": "2025-09-30",
+    "revenue": "318.4",
+    "cost_of_sales": "221.7",
+    "gross_profit": "96.7",
+    "operating_expenses": "61.3",
+    "finance_costs": "5.2",
+    "profit_before_tax": "30.2",
+    "tax": "4.9",
+    "net_profit": "25.3",
+    "non_current_assets": "140.6",
+    "cash": "33.2",
+    "current_assets": "121.5",
+    "total_assets": "262.1",
+    "current_liabilities": "77.4",
+    "non_current_liabilities": "49.8",
+    "total_liabilities": "127.2",
+    "equity": "134.9",
+    "opening_cash": "31.6",
+    "net_cash_change": "6.6",
+    "closing_cash": "38.2",
+    "opening_retained": "66.0",
+    "dividends": "10.0",
+    "closing_retained": "81.3",
+    "directors_accounts": [
+     "Anselm Crowhurst",
+     "Petra Lindqvale"
+    ],
+    "related_party_in_notes": "Yes",
+    "going_concern_doubt": "No",
+    "audit_opinion": "unmodified",
+    "audit_date": "2026-01-15"
+   },
+   "rejected": [],
+   "checks": {
+    "F1": {
+     "result": "pass",
+     "detail": "calculated 96.7, stated 96.7"
+    },
+    "F2": {
+     "result": "pass",
+     "detail": "calculated 30.2, stated 30.2"
+    },
+    "F3": {
+     "result": "pass",
+     "detail": "calculated 25.3, stated 25.3"
+    },
+    "F4": {
+     "result": "pass",
+     "detail": "calculated 262.1, stated 262.1"
+    },
+    "F5": {
+     "result": "pass",
+     "detail": "calculated 127.2, stated 127.2"
+    },
+    "F6": {
+     "result": "pass",
+     "detail": "calculated 262.1, stated 262.1"
+    },
+    "F7": {
+     "result": "pass",
+     "detail": "calculated 38.2, stated 38.2"
+    },
+    "F8": {
+     "result": "fail",
+     "detail": "calculated 33.2, stated 38.2"
+    },
+    "F9": {
+     "result": "pass",
+     "detail": "calculated 81.3, stated 81.3"
+    },
+    "V1": {
+     "result": "pass",
+     "detail": "form HK$318,400,000, accounts HK$318,400,000"
+    },
+    "V2": {
+     "result": "fail",
+     "detail": "total 95%"
+    },
+    "V3": {
+     "result": "pass",
+     "detail": "1 holder(s) above 25%"
+    },
+    "V4": {
+     "result": "pass",
+     "detail": "same names"
+    },
+    "V5": {
+     "result": "pass",
+     "detail": "all given"
+    },
+    "V6": {
+     "result": "pass",
+     "detail": "unmodified"
+    },
+    "V7": {
+     "result": "pass",
+     "detail": "doubt stated: No"
+    },
+    "V8": {
+     "result": "pass",
+     "detail": "9 months"
+    },
+    "V9": {
+     "result": "pass",
+     "detail": "valid until 2026-10-31"
+    },
+    "V10": {
+     "result": "fail",
+     "detail": "form No, notes Yes"
+    },
+    "V11": {
+     "result": "pass",
+     "detail": "ratio 1.57"
+    }
+   },
+   "route": "Escalate to senior reviewer"
+  },
+  "sable_peak": {
+   "pack": "sable_peak",
+   "fields": {
+    "company_name": "Sable Peak Energy Limited",
+    "registration_number": null,
+    "incorporation_date": "2008-06-17",
+    "application_date": "2026-06-15",
+    "br_valid_until": "2026-02-28",
+    "declared_revenue": "HK$207,900,000",
+    "owners": [
+     {
+      "name": "Leocadia Thornby",
+      "percent": "70%"
+     },
+     {
+      "name": "Emeric Stroud",
+      "percent": "30%"
+     }
+    ],
+    "beneficial_owners": [
+     "Leocadia Thornby",
+     "Emeric Stroud"
+    ],
+    "directors_form": [
+     "Leocadia Thornby",
+     "Emeric Stroud"
+    ],
+    "related_party_declared": "No",
+    "currency_unit": "HK$'000",
+    "year_end": "2024-06-30",
+    "revenue": "207,900",
+    "cost_of_sales": "160,300",
+    "gross_profit": "47,600",
+    "operating_expenses": "30,200",
+    "finance_costs": "6,100",
+    "profit_before_tax": "11,300",
+    "tax": "1,900",
+    "net_profit": "9,400",
+    "non_current_assets": "133,000",
+    "cash": "14,700",
+    "current_assets": "71,200",
+    "total_assets": "204,200",
+    "current_liabilities": "52,600",
+    "non_current_liabilities": "61,000",
+    "total_liabilities": "113,600",
+    "equity": "90,600",
+    "opening_cash": "11,900",
+    "net_cash_change": "2,800",
+    "closing_cash": "14,700",
+    "opening_retained": "40,800",
+    "dividends": "3,000",
+    "closing_retained": "50,200",
+    "directors_accounts": [
+     "Leocadia Thornby",
+     "Emeric Stroud"
+    ],
+    "related_party_in_notes": "No",
+    "going_concern_doubt": "No",
+    "audit_opinion": "unmodified",
+    "audit_date": "2024-11-29"
+   },
+   "rejected": [],
+   "checks": {
+    "F1": {
+     "result": "pass",
+     "detail": "calculated 47,600.0, stated 47,600.0"
+    },
+    "F2": {
+     "result": "pass",
+     "detail": "calculated 11,300.0, stated 11,300.0"
+    },
+    "F3": {
+     "result": "pass",
+     "detail": "calculated 9,400.0, stated 9,400.0"
+    },
+    "F4": {
+     "result": "pass",
+     "detail": "calculated 204,200.0, stated 204,200.0"
+    },
+    "F5": {
+     "result": "pass",
+     "detail": "calculated 113,600.0, stated 113,600.0"
+    },
+    "F6": {
+     "result": "pass",
+     "detail": "calculated 204,200.0, stated 204,200.0"
+    },
+    "F7": {
+     "result": "pass",
+     "detail": "calculated 14,700.0, stated 14,700.0"
+    },
+    "F8": {
+     "result": "pass",
+     "detail": "calculated 14,700.0, stated 14,700.0"
+    },
+    "F9": {
+     "result": "fail",
+     "detail": "calculated 47,200.0, stated 50,200.0"
+    },
+    "V1": {
+     "result": "pass",
+     "detail": "form HK$207,900,000, accounts HK$207,900,000"
+    },
+    "V2": {
+     "result": "pass",
+     "detail": "total 100%"
+    },
+    "V3": {
+     "result": "pass",
+     "detail": "2 holder(s) above 25%"
+    },
+    "V4": {
+     "result": "pass",
+     "detail": "same names"
+    },
+    "V5": {
+     "result": "fail",
+     "detail": "missing: registration_number"
+    },
+    "V6": {
+     "result": "pass",
+     "detail": "unmodified"
+    },
+    "V7": {
+     "result": "pass",
+     "detail": "doubt stated: No"
+    },
+    "V8": {
+     "result": "fail",
+     "detail": "24 months"
+    },
+    "V9": {
+     "result": "fail",
+     "detail": "valid until 2026-02-28"
+    },
+    "V10": {
+     "result": "pass",
+     "detail": "form No, notes No"
+    },
+    "V11": {
+     "result": "pass",
+     "detail": "ratio 1.35"
+    }
+   },
+   "route": "Query applicant"
+  },
+  "opal_reef": {
+   "pack": "opal_reef",
+   "fields": {
+    "company_name": "Opal Reef Textiles Limited",
+    "registration_number": "F-1001672",
+    "incorporation_date": "2005-03-30",
+    "application_date": "2026-06-15",
+    "br_valid_until": "2027-01-31",
+    "declared_revenue": "HK$96.1 million",
+    "owners": [
+     {
+      "name": "Basil Quennell",
+      "percent": "34%"
+     },
+     {
+      "name": "Hedda Ravensworth",
+      "percent": "33%"
+     },
+     {
+      "name": "Osric Tolland",
+      "percent": "33%"
+     }
+    ],
+    "beneficial_owners": [
+     "Basil Quennell",
+     "Hedda Ravensworth",
+     "Osric Tolland"
+    ],
+    "directors_form": [
+     "Basil Quennell",
+     "Hedda Ravensworth"
+    ],
+    "related_party_declared": "Yes",
+    "currency_unit": "HK$ million",
+    "year_end": "2025-12-31",
+    "revenue": "96.1",
+    "cost_of_sales": "71.4",
+    "gross_profit": "24.7",
+    "operating_expenses": "26.9",
+    "finance_costs": "1.6",
+    "profit_before_tax": "(3.8)",
+    "tax": "0.0",
+    "net_profit": "(3.8)",
+    "non_current_assets": "44.2",
+    "cash": "7.5",
+    "current_assets": "39.9",
+    "total_assets": "84.1",
+    "current_liabilities": "24.3",
+    "non_current_liabilities": "15.7",
+    "total_liabilities": "40.0",
+    "equity": "44.1",
+    "opening_cash": "9.8",
+    "net_cash_change": "(2.3)",
+    "closing_cash": "7.5",
+    "opening_retained": "21.5",
+    "dividends": "0.0",
+    "closing_retained": "17.7",
+    "directors_accounts": [
+     "Basil Quennell",
+     "Hedda Ravensworth"
+    ],
+    "related_party_in_notes": "Yes",
+    "going_concern_doubt": "No",
+    "audit_opinion": "unmodified",
+    "audit_date": "2026-03-27"
+   },
+   "rejected": [],
+   "checks": {
+    "F1": {
+     "result": "pass",
+     "detail": "calculated 24.7, stated 24.7"
+    },
+    "F2": {
+     "result": "pass",
+     "detail": "calculated -3.8, stated -3.8"
+    },
+    "F3": {
+     "result": "pass",
+     "detail": "calculated -3.8, stated -3.8"
+    },
+    "F4": {
+     "result": "pass",
+     "detail": "calculated 84.1, stated 84.1"
+    },
+    "F5": {
+     "result": "pass",
+     "detail": "calculated 40.0, stated 40.0"
+    },
+    "F6": {
+     "result": "pass",
+     "detail": "calculated 84.1, stated 84.1"
+    },
+    "F7": {
+     "result": "pass",
+     "detail": "calculated 7.5, stated 7.5"
+    },
+    "F8": {
+     "result": "pass",
+     "detail": "calculated 7.5, stated 7.5"
+    },
+    "F9": {
+     "result": "pass",
+     "detail": "calculated 17.7, stated 17.7"
+    },
+    "V1": {
+     "result": "pass",
+     "detail": "form HK$96,100,000, accounts HK$96,100,000"
+    },
+    "V2": {
+     "result": "pass",
+     "detail": "total 100%"
+    },
+    "V3": {
+     "result": "pass",
+     "detail": "3 holder(s) above 25%"
+    },
+    "V4": {
+     "result": "pass",
+     "detail": "same names"
+    },
+    "V5": {
+     "result": "pass",
+     "detail": "all given"
+    },
+    "V6": {
+     "result": "pass",
+     "detail": "unmodified"
+    },
+    "V7": {
+     "result": "pass",
+     "detail": "doubt stated: No"
+    },
+    "V8": {
+     "result": "pass",
+     "detail": "6 months"
+    },
+    "V9": {
+     "result": "pass",
+     "detail": "valid until 2027-01-31"
+    },
+    "V10": {
+     "result": "pass",
+     "detail": "form Yes, notes Yes"
+    },
+    "V11": {
+     "result": "pass",
+     "detail": "ratio 1.64"
+    }
+   },
+   "route": "Ready for officer review"
+  },
+  "quill_harbour": {
+   "pack": "quill_harbour",
+   "fields": {
+    "company_name": "Quill Harbour Media Limited",
+    "registration_number": "F-1001958",
+    "incorporation_date": "2020-11-05",
+    "application_date": "2026-06-15",
+    "br_valid_until": "2026-07-31",
+    "declared_revenue": "HK$58,200,000",
+    "owners": [
+     {
+      "name": "Sunniva Prowse",
+      "percent": "74%"
+     },
+     {
+      "name": "Caspian Yarrow",
+      "percent": "26%"
+     }
+    ],
+    "beneficial_owners": [
+     "Sunniva Prowse"
+    ],
+    "directors_form": [
+     "Sunniva Prowse",
+     "Caspian Yarrow"
+    ],
+    "related_party_declared": "No",
+    "currency_unit": "HK$'000",
+    "year_end": "2025-12-31",
+    "revenue": "58,200",
+    "cost_of_sales": "35,700",
+    "gross_profit": "23,500",
+    "operating_expenses": "16,800",
+    "finance_costs": "700",
+    "profit_before_tax": "6,000",
+    "tax": "800",
+    "net_profit": "5,200",
+    "non_current_assets": "12,600",
+    "cash": "5,900",
+    "current_assets": "21,400",
+    "total_assets": "34,000",
+    "current_liabilities": "13,900",
+    "non_current_liabilities": "4,200",
+    "total_liabilities": "18,100",
+    "equity": "15,900",
+    "opening_cash": "4,300",
+    "net_cash_change": "1,600",
+    "closing_cash": "5,900",
+    "opening_retained": "8,100",
+    "dividends": "1,200",
+    "closing_retained": "12,100",
+    "directors_accounts": [
+     "Sunniva Prowse",
+     "Caspian Yarrow"
+    ],
+    "related_party_in_notes": "No",
+    "going_concern_doubt": "No",
+    "audit_opinion": "unmodified",
+    "audit_date": "2026-05-08"
+   },
+   "rejected": [],
+   "checks": {
+    "F1": {
+     "result": "fail",
+     "detail": "calculated 22,500.0, stated 23,500.0"
+    },
+    "F2": {
+     "result": "pass",
+     "detail": "calculated 6,000.0, stated 6,000.0"
+    },
+    "F3": {
+     "result": "pass",
+     "detail": "calculated 5,200.0, stated 5,200.0"
+    },
+    "F4": {
+     "result": "pass",
+     "detail": "calculated 34,000.0, stated 34,000.0"
+    },
+    "F5": {
+     "result": "pass",
+     "detail": "calculated 18,100.0, stated 18,100.0"
+    },
+    "F6": {
+     "result": "pass",
+     "detail": "calculated 34,000.0, stated 34,000.0"
+    },
+    "F7": {
+     "result": "pass",
+     "detail": "calculated 5,900.0, stated 5,900.0"
+    },
+    "F8": {
+     "result": "pass",
+     "detail": "calculated 5,900.0, stated 5,900.0"
+    },
+    "F9": {
+     "result": "pass",
+     "detail": "calculated 12,100.0, stated 12,100.0"
+    },
+    "V1": {
+     "result": "pass",
+     "detail": "form HK$58,200,000, accounts HK$58,200,000"
+    },
+    "V2": {
+     "result": "pass",
+     "detail": "total 100%"
+    },
+    "V3": {
+     "result": "fail",
+     "detail": "not declared: Caspian Yarrow"
+    },
+    "V4": {
+     "result": "pass",
+     "detail": "same names"
+    },
+    "V5": {
+     "result": "pass",
+     "detail": "all given"
+    },
+    "V6": {
+     "result": "pass",
+     "detail": "unmodified"
+    },
+    "V7": {
+     "result": "pass",
+     "detail": "doubt stated: No"
+    },
+    "V8": {
+     "result": "pass",
+     "detail": "6 months"
+    },
+    "V9": {
+     "result": "pass",
+     "detail": "valid until 2026-07-31"
+    },
+    "V10": {
+     "result": "pass",
+     "detail": "form No, notes No"
+    },
+    "V11": {
+     "result": "pass",
+     "detail": "ratio 1.54"
+    }
+   },
+   "route": "Escalate to senior reviewer"
+  }
+ },
+ "wrong_fields": {
+  "lotus_grid": [],
+  "marble_quay": [],
+  "tern_bay": [],
+  "cobalt_finch": [],
+  "juniper_vale": [],
+  "sable_peak": [],
+  "opal_reef": [],
+  "quill_harbour": []
+ }
+}
